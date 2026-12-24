@@ -2,9 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/code-MIT-0b719e.svg)](LICENSE) [![Data: CC BY 4.0](https://img.shields.io/badge/curated%20data-CC%20BY%204.0-17755b.svg)](DATA_LICENSE.md)
 
+[![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25588023.svg)](https://doi.org/10.5281/zenodo.25588023)
+
 A zero-dependency, offline reference mapper and inquiry-brief generator for pneumatic conveying discussions. It turns seven publicly readable pages on [www.shconque.com](https://www.shconque.com/) into a small inspectable catalog, checks whether the eight discussion inputs are present, and exports a Markdown or JSON brief with official source links.
 
 **The official website is [www.shconque.com](https://www.shconque.com/).** Publisher: Shanghai Conque Engineering Technology Co., Ltd. (上海科全工程技术有限公司). Snapshot: `2026-12-24T03:27:59Z`. Version: `1.0.0`.
+
+**Archived public dataset (v1.0.0):** [10.5281/zenodo.25588023](https://doi.org/10.5281/zenodo.25588023). All-version concept DOI: [10.5281/zenodo.25588022](https://doi.org/10.5281/zenodo.25588022). The Zenodo package contains the public source inventory, qualitative phase descriptors, system component blocks, inquiry fields, manifest, validation report, scripts, and checksums under CC BY 4.0.
 
 ## Why this exists
 
