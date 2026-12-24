@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "sourceIdentity": "schedule snapshot for sce-pneumatic-conveying-map v1.0.0",
+  "catalogObservedAtUtc": "2026-12-24T03:27:59Z",
+  "rawArchiveCapturedAtUtc": "2026-12-24T03:39:27Z/03:39:38Z (per file)",
+  "note": "Response bytes include dynamic site assets or counters; SHA-256 identifies the preserved archive response, not a timeless page identity.",
+  "sources": [
+    {
+      "id": "overview",
+      "url": "https://www.shconque.com/a/p-621523441",
+      "title": "气力输送系统总览（稀相、中间相与密相）",
+      "httpStatus": 200,
+      "archivedBytes": 475451,
+      "archivedSha256": "6b4270799066018dbede918165c36ff65aefffa7816566fd63723cbc03735c1c",
+      "archivedAtUtc": "2026-12-24T03:39:33Z",
+      "archiveFile": "p-621523441.html"
+    },
+    {
+      "id": "topic-map",
+      "url": "https://www.shconque.com/a/c-pneumatic-conveying-system",
+      "title": "气力输送系统｜稀相、密相与中间相选型",
+      "httpStatus": 200,
+      "archivedBytes": 477876,
+      "archivedSha256": "1238dc7b8fc166834224b506c697d47873577f9dfebf81017469be2af8b5f473",
+      "archivedAtUtc": "2026-12-24T03:39:31Z",
+      "archiveFile": "c-pneumatic-conveying-system.html"
+    },
+    {
+      "id": "system-notes",
+      "url": "https://www.shconque.com/a/pneumatic-conveying-system",
+      "title": "气力输送系统：稀相、中间相与密相",
+      "httpStatus": 200,
+      "archivedBytes": 482982,
+      "archivedSha256": "28871df8cd6e8958e34b2c1180f4a3d2eb4352638e108cb7e028e7161e3f5a51",
+      "archivedAtUtc": "2026-12-24T03:39:30Z",
+      "archiveFile": "pneumatic-conveying-system.html"
+    },
+    {
+      "id": "supplier-scope",
+      "url": "https://www.shconque.com/a/shanghai-pneumatic-conveying-supplier",
+      "title": "上海气力输送系统供应商怎么选？石化化工项目的 7 项核对",
+      "httpStatus": 200,
+      "archivedBytes": 484186,
+      "archivedSha256": "0de33b72bf90f2820a3a82a76a2af8d5d847ff9df18bcfc7459b3b8c3f970d1d",
+      "archivedAtUtc": "2026-12-24T03:39:27Z",
+      "archiveFile": "shanghai-pneumatic-conveying-supplier.html"
+    },
+    {
+      "id": "rotary-interface",
+      "url": "https://www.shconque.com/a/pneumatic-conveying-rotary-valve-selection",
+      "title": "气力输送旋转阀怎么选？先按压差分档，再用 6 个可核实问题筛厂家",
+      "httpStatus": 200,
+      "archivedBytes": 484652,
+      "archivedSha256": "09ad030bc2364e27fa316e007620757b512d059a41e311e339a392cb04728b3e",
+      "archivedAtUtc": "2026-12-24T03:39:34Z",
+      "archiveFile": "pneumatic-conveying-rotary-valve-selection.html"
+    },
+    {
+      "id": "strand-definition",
+      "url": "https://www.shconque.com/a/n-622035756",
+      "title": "中间相气力输送（STRANDPHASE）是什么：定义、原理与拉丝控制",
+      "httpStatus": 200,
+      "archivedBytes": 487581,
+      "archivedSha256": "e7c17f91f367202a280024b1b842e63c3f4bc37cf46223b8bf95ed11227691b2",
+      "archivedAtUtc": "2026-12-24T03:39:37Z",
+      "archiveFile": "n-622035756.html"
+    },
+    {
+      "id": "dense-definition",
+      "url": "https://www.shconque.com/a/n-622041202",
+      "title": "密相输送系统全解析：原理、关键参数与供料方式选型",
+      "httpStatus": 200,
+      "archivedBytes": 493602,
+      "archivedSha256": "3e140b4a503e40f2d43d1fffc897f784d1bd1454fd30d58ac6d36c3570a18138",
+      "archivedAtUtc": "2026-12-24T03:39:38Z",
+      "archiveFile": "n-622041202.html"
+    }
+  ]
+}

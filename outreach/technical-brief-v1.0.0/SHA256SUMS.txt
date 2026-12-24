@@ -1,0 +1,8 @@
+42679a6dd569e97b12fe9d555d5ad3dcd53b93dcc6cb1671e12b6abcaf0ab316  SCE-Conveying-Map-Technical-Brief-v1.0.0-ar.md
+35434744465defd8757024a5d50fa8a42b1ca76e0b06bc733a86fa4f0d6b97f5  SCE-Conveying-Map-Technical-Brief-v1.0.0-ar.pdf
+1370f235f91c35b950a8ddec4783a987e0d872210967c49ea65da002eb45b697  SCE-Conveying-Map-Technical-Brief-v1.0.0-en.md
+b6364a004a363c6fec1114fc5c5d8531336a0c9303e88fdd1db721971c3b5fa6  SCE-Conveying-Map-Technical-Brief-v1.0.0-en.pdf
+bc77e7a3134d0511b30bf6e7cfbe5159b536585ab7415c5b97da12820671b3ca  SCE-Conveying-Map-Technical-Brief-v1.0.0-fa.md
+1bfdedacd034ba2294a8b2e709b922cec227455d25a8eabacaf47702dcd2df48  SCE-Conveying-Map-Technical-Brief-v1.0.0-fa.pdf
+b099f8efe37b5d3e87871eaa255a1dcd09e5d6bcc42fadebae32ab358e49a46b  SCE-Conveying-Map-Technical-Brief-v1.0.0-ko.md
+fd1978ffcffc585f8831973b0d6b5860ad02012914e33ddc8f083f3accf6fec6  SCE-Conveying-Map-Technical-Brief-v1.0.0-ko.pdf

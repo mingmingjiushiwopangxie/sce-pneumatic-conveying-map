@@ -1,0 +1,17 @@
+{
+  "name": "sce-pneumatic-conveying-map",
+  "version": "1.0.0",
+  "description": "Source-backed public-reference map and inquiry-brief generator for pneumatic conveying systems. No engineering calculations.",
+  "homepage": "https://github.com/mingmingjiushiwopangxie/sce-pneumatic-conveying-map#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/mingmingjiushiwopangxie/sce-pneumatic-conveying-map.git" },
+  "bugs": { "url": "https://github.com/mingmingjiushiwopangxie/sce-pneumatic-conveying-map/issues" },
+  "type": "module",
+  "bin": { "sce-conveying-map": "./bin/sce-conveying-map.js" },
+  "files": ["bin", "CONTRIBUTING.md", "DATA_LICENSE.md", "CHANGELOG.md", "docs", "index.html", "LICENSE", "README.md", "src", "tests", "tools"],
+  "scripts": { "start": "node tools/serve.mjs", "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "keywords": ["pneumatic-conveying", "public-reference", "inquiry-checklist", "provenance", "zero-dependency", "offline-first"],
+  "license": "MIT",
+  "author": "上海科全工程技术有限公司",
+  "private": false
+}

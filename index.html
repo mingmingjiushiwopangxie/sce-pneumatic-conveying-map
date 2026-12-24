@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>SCE Pneumatic Conveying Public Reference</title>
+  <meta name="description" content="Offline source-backed inquiry brief generator for pneumatic conveying systems. No engineering calculations.">
+  <style>
+    :root{--ink:#142532;--muted:#526676;--navy:#0f405d;--blue:#0b719e;--paper:#f3f7f9;--line:#c9d9e2;--warn:#9a4f14;--warnbg:#fff5e8}
+    *{box-sizing:border-box} body{margin:0;color:var(--ink);background:linear-gradient(180deg,#e8f1f5 0,#f8fafb 430px);font:15px/1.55 "Segoe UI",Arial,sans-serif}
+    header{background:#0c344c;color:#fff;border-bottom:5px solid #d57b26}.bar{max-width:1180px;margin:auto;padding:20px 24px;display:flex;justify-content:space-between;gap:20px;align-items:center}.brand{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}.bar a{color:#c8e8f8;text-decoration:none}.bar a:hover{text-decoration:underline}
+    main{max-width:1180px;margin:auto;padding:28px 24px 54px}.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:end;margin-bottom:20px}h1{font-size:clamp(30px,5vw,54px);line-height:1.03;margin:0 0 12px;color:#0c344c;letter-spacing:-.035em}.lead{font-size:18px;color:#365466;max-width:790px;margin:0}.stamp{background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);padding:14px 16px}.stamp b{display:block;color:var(--navy)}
+    .notice{background:var(--warnbg);border:1px solid #efd0aa;border-left:5px solid var(--warn);padding:12px 15px;margin:18px 0 24px;color:#623817}.layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,.55fr);gap:22px}.panel{background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px #18384b0c}.panel-pad{padding:20px}.panel h2{margin:0 0 5px;color:var(--navy);font-size:21px}.panel h3{color:var(--navy);margin:22px 0 8px}.muted{color:var(--muted)}.field{margin:14px 0}.field label{display:block;font-weight:700;margin-bottom:4px}.field small{display:block;color:var(--muted);margin:0 0 6px}.field textarea{width:100%;min-height:66px;resize:vertical;border:1px solid #b6cad6;border-radius:5px;padding:9px 10px;font:inherit;background:#fbfdfe}.field textarea:focus{outline:3px solid #b7dcec;border-color:var(--blue)}
+    .actions{display:flex;flex-wrap:wrap;gap:9px;margin:17px 0}.btn{border:1px solid #9db9c8;background:#fff;color:#0e4f70;padding:9px 13px;border-radius:5px;font-weight:700;cursor:pointer}.btn.primary{background:#0c6692;color:#fff;border-color:#0c6692}.btn:hover{filter:brightness(.96)}.result{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:15px 0}.metric{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:10px}.metric b{display:block;font-size:23px;color:var(--navy)}.metric span{font-size:12px;color:var(--muted)}
+    .side{padding:20px}.source{padding:11px 0;border-bottom:1px solid #dfe8ed}.source:last-child{border:0}.source a{color:#0a5f89;font-weight:700;text-decoration:none}.source p{margin:3px 0 0;color:var(--muted);font-size:13px}.tag{display:inline-block;padding:2px 7px;border-radius:99px;background:#e2f0f6;color:#0c5d84;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em}pre{background:#102a3b;color:#ecf6fa;padding:16px;border-radius:6px;overflow:auto;white-space:pre-wrap;max-height:460px;font:12px/1.5 Consolas,monospace}footer{margin-top:26px;color:#536a79;font-size:13px}@media(max-width:850px){.hero,.layout{grid-template-columns:1fr}.result{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+<header><div class="bar"><span class="brand">SCE · Public Reference</span><a href="https://www.shconque.com/">www.shconque.com ↗</a></div></header>
+<main>
+  <section class="hero">
+    <div><div class="tag">Offline · Source-attached · Zero dependencies</div><h1>Pneumatic conveying<br>inquiry brief</h1><p class="lead">Organize the public-site discussion topics into a traceable brief. The page reports whether each field has a statement and links every reminder to a captured official source.</p></div>
+    <aside class="stamp"><b>Snapshot</b><span id="snapshot"></span><b style="margin-top:8px">Scope</b><span>Presence and provenance only. No calculation, sizing, selection, approval, or certification.</span></aside>
+  </section>
+  <div class="notice"><strong>Boundary.</strong> This tool does not calculate velocity, pressure drop, gas demand, leakage, solids loading, capacity, or any other engineering result. It does not contain or reproduce the company's knowledge-base calculation software.</div>
+  <div class="layout">
+    <section class="panel panel-pad">
+      <h2>Discussion-input brief</h2><p class="muted">Enter project statements in your own words. Blank or explicitly unresolved values are shown as gaps. A populated field is still subject to technical review.</p>
+      <div id="fields"></div>
+      <div class="actions"><button class="btn primary" id="download">Download Markdown</button><button class="btn" id="example">Fill illustrative example</button><button class="btn" id="clear">Clear</button></div>
+      <div class="result" id="summary"></div>
+      <h3>Generated brief preview</h3><pre id="preview"></pre>
+    </section>
+    <aside class="panel side"><h2>Captured public sources</h2><p class="muted">The source pages remain the authority. This snapshot records where the prompts came from.</p><div id="sources"></div><h3>Qualitative modes</h3><div id="phases"></div></aside>
+  </div>
+  <footer>Software: MIT License. Curated public-reference data: CC BY 4.0 where applicable. Company names, trademarks, and live pages remain with their respective rights holders.</footer>
+</main>
+<script type="module">
+import { INQUIRY_FIELDS, SOURCES, PHASES, SNAPSHOT_UTC, TOOL_VERSION, buildBrief, renderMarkdownBrief } from "./src/model.js";
+const fields=document.querySelector("#fields"), preview=document.querySelector("#preview"), summary=document.querySelector("#summary");
+document.querySelector("#snapshot").textContent=`v${TOOL_VERSION} · ${SNAPSHOT_UTC}`;
+for(const f of INQUIRY_FIELDS){const d=document.createElement("div");d.className="field";d.innerHTML=`<label for="${f.key}">${f.label}</label><small>${f.prompt}</small><textarea id="${f.key}" data-key="${f.key}" dir="auto"></textarea>`;fields.append(d)}
+document.querySelector("#sources").innerHTML=SOURCES.map(s=>`<div class="source"><a href="${s.url}" target="_blank" rel="noreferrer">${s.id} · ${s.title}</a><p>${s.scope}</p></div>`).join("");
+document.querySelector("#phases").innerHTML=PHASES.map(p=>`<div class="source"><strong>${p.labelZh} / ${p.labelEn}</strong><p>${p.materialState}. ${p.pressurePattern}.</p></div>`).join("");
+function inquiry(){return Object.fromEntries(INQUIRY_FIELDS.map(f=>[f.key,document.getElementById(f.key).value]))}
+function refresh(){const b=buildBrief(inquiry());const s=b.audit.summary;summary.innerHTML=[[s.provided,"provided"],[s.unresolved,"unresolved"],[s.missing,"missing"],[s.total,"fields"]].map(([n,l])=>`<div class="metric"><b>${n}</b><span>${l}</span></div>`).join("");preview.textContent=renderMarkdownBrief(b);window.__briefMarkdown=renderMarkdownBrief(b)}
+fields.addEventListener("input",refresh);document.querySelector("#clear").onclick=()=>{for(const f of INQUIRY_FIELDS)document.getElementById(f.key).value="";refresh()};
+document.querySelector("#example").onclick=()=>{const e={material_identity:"Example mineral powder — illustrative, not a customer case.",material_behavior:"Project team to verify moisture, flowability, friability, abrasiveness, and sensitivity.",target_capacity:"State the target mass throughput and continuous or batch pattern.",route_geometry:"State horizontal and vertical distance, bends, feed points, discharge points, and constraints.",available_gas_supply:"State gas type, available pressure and quantity, and treatment or inert-gas requirements.",conveying_state_target:"Dilute phase is a discussion hypothesis only; duty-specific verification is still required.",safety_environment:"Confirm explosion-protection scope and whether nitrogen or a closed loop is required.",interfaces_acceptance:"Confirm responsibility matrix, control and interlock interfaces, documents, and acceptance evidence."};for(const f of INQUIRY_FIELDS)document.getElementById(f.key).value=e[f.key]||"";refresh()};
+document.querySelector("#download").onclick=()=>{const url=URL.createObjectURL(new Blob([window.__briefMarkdown||""],{type:"text/markdown;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download="sce-conveying-public-reference-brief.md";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+refresh();
+</script>
+</body></html>

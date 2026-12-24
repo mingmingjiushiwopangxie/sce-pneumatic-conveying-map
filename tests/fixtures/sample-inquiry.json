@@ -1,0 +1,10 @@
+{
+  "material_identity": "Example free-flowing mineral powder; this file is illustrative and is not a customer case.",
+  "material_behavior": "Project team to verify moisture, abrasiveness, friability, and electrostatic sensitivity.",
+  "target_capacity": "State the required mass throughput and continuous or batch operating pattern in the real inquiry.",
+  "route_geometry": "State horizontal and vertical distances, bends, feed points, discharge points, and site constraints.",
+  "available_gas_supply": "State gas type, available pressure and quantity, and any drying or inert-gas requirement.",
+  "conveying_state_target": "Dilute phase is a discussion hypothesis only and remains subject to duty-specific verification.",
+  "safety_environment": "Confirm dust or gas explosion-protection scope and whether a nitrogen closed loop is required.",
+  "interfaces_acceptance": "Confirm responsibility matrix, controls and interlock interfaces, documentation, and acceptance evidence."
+}
